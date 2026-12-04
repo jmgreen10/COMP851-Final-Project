@@ -1,0 +1,163 @@
+experiment,library,api,n_rows,partitions,cores,repeat,seconds,metric_name,metric,extra
+A_sklearn_rf,sklearn,scikit-learn RandomForest,100000,-1,2,0,9.834448795000071,F1_attack,0.950520073879654,"{""predict_s"": 0.12385843200013369}"
+A_sklearn_rf,sklearn,scikit-learn RandomForest,100000,-1,2,1,9.55697794899993,F1_attack,0.950520073879654,"{""predict_s"": 0.06835696100006317}"
+A_sklearn_rf,sklearn,scikit-learn RandomForest,250000,-1,2,0,29.768742348999922,F1_attack,0.9516122803630045,"{""predict_s"": 0.1395762890001606}"
+A_sklearn_rf,sklearn,scikit-learn RandomForest,250000,-1,2,1,29.768816217999984,F1_attack,0.9516122803630045,"{""predict_s"": 0.17047037299994372}"
+A_sklearn_rf,sklearn,scikit-learn RandomForest,500000,-1,2,0,71.37426101300002,F1_attack,0.9517624159263042,"{""predict_s"": 0.2850614440001209}"
+A_sklearn_rf,sklearn,scikit-learn RandomForest,500000,-1,2,1,68.89273333699998,F1_attack,0.9517624159263042,"{""predict_s"": 0.29281264399992324}"
+A_sklearn_rf,sklearn,scikit-learn RandomForest,1000000,-1,2,0,140.82742971300013,F1_attack,0.9510850145344626,"{""predict_s"": 0.54725618700013}"
+C_spark_prep,spark,DataFrame + VectorAssembler,100000,-1,2,0,13.627183177999996,,,"{""train_rows"": 80079, ""test_rows"": 19921, ""train_partitions"": 2}"
+C_spark_rf,spark,MLlib RandomForest (DataFrame API),100000,-1,2,0,33.538822983000045,F1_attack,0.9518060558855028,"{""predict_s"": 2.1217105969999466, ""train_partitions"": 2}"
+C_spark_rf,spark,MLlib RandomForest (DataFrame API),100000,-1,2,1,30.517042790999767,F1_attack,0.9518060558855028,"{""predict_s"": 0.9021246560000691, ""train_partitions"": 2}"
+C_spark_prep,spark,DataFrame + VectorAssembler,250000,-1,2,0,14.036446701999921,,,"{""train_rows"": 200031, ""test_rows"": 49969, ""train_partitions"": 2}"
+C_spark_rf,spark,MLlib RandomForest (DataFrame API),250000,-1,2,0,69.84565032899991,F1_attack,0.9517811606521906,"{""predict_s"": 1.5139492799999061, ""train_partitions"": 2}"
+C_spark_rf,spark,MLlib RandomForest (DataFrame API),250000,-1,2,1,68.52343279499974,F1_attack,0.9517811606521906,"{""predict_s"": 2.6165594359999886, ""train_partitions"": 2}"
+C_spark_prep,spark,DataFrame + VectorAssembler,500000,-1,2,0,10.397243049999815,,,"{""train_rows"": 399708, ""test_rows"": 100292, ""train_partitions"": 2}"
+C_spark_rf,spark,MLlib RandomForest (DataFrame API),500000,-1,2,0,123.7349925919998,F1_attack,0.9513732292570106,"{""predict_s"": 2.4883844820001286, ""train_partitions"": 2}"
+C_spark_rf,spark,MLlib RandomForest (DataFrame API),500000,-1,2,1,121.69622837399993,F1_attack,0.9513732292570106,"{""predict_s"": 2.5287167010001212, ""train_partitions"": 2}"
+C_spark_prep,spark,DataFrame + VectorAssembler,1000000,-1,2,0,19.136108482000054,,,"{""train_rows"": 800059, ""test_rows"": 199941, ""train_partitions"": 2}"
+C_spark_rf,spark,MLlib RandomForest (DataFrame API),1000000,-1,2,0,217.15065860899995,F1_attack,0.9515625453104308,"{""predict_s"": 5.5290387559998635, ""train_partitions"": 2}"
+F_partition_sweep,spark,MLlib RandomForest (DataFrame API),500000,1,2,0,120.67383015799987,F1_attack,0.9513732292570106,"{""predict_s"": 2.9128251580000324}"
+F_partition_sweep,spark,MLlib RandomForest (DataFrame API),500000,1,2,1,113.08893025999987,F1_attack,0.9513732292570106,"{""predict_s"": 3.4783253700002206}"
+F_partition_sweep,spark,MLlib RandomForest (DataFrame API),500000,2,2,0,106.87284528999999,F1_attack,0.9519347562033663,"{""predict_s"": 4.996729560999938}"
+F_partition_sweep,spark,MLlib RandomForest (DataFrame API),500000,2,2,1,104.7143853130001,F1_attack,0.9519347562033663,"{""predict_s"": 2.633206257999973}"
+F_partition_sweep,spark,MLlib RandomForest (DataFrame API),500000,4,2,0,107.58467496999992,F1_attack,0.9511058025737844,"{""predict_s"": 3.576898192000044}"
+F_partition_sweep,spark,MLlib RandomForest (DataFrame API),500000,4,2,1,110.9597058559998,F1_attack,0.9511058025737844,"{""predict_s"": 2.4040962999997646}"
+F_partition_sweep,spark,MLlib RandomForest (DataFrame API),500000,8,2,0,114.44294297200031,F1_attack,0.9514559364822416,"{""predict_s"": 2.916295592000097}"
+F_partition_sweep,spark,MLlib RandomForest (DataFrame API),500000,8,2,1,112.38552521999918,F1_attack,0.9514559364822416,"{""predict_s"": 2.3799974829998973}"
+F_partition_sweep,spark,MLlib RandomForest (DataFrame API),500000,16,2,0,124.41666514200006,F1_attack,0.9517052574755634,"{""predict_s"": 2.630149963999429}"
+F_partition_sweep,spark,MLlib RandomForest (DataFrame API),500000,16,2,1,127.5268689329996,F1_attack,0.9517052574755634,"{""predict_s"": 2.906024157000502}"
+B_pandas,pandas,pandas groupby,100000,-1,-1,0,0.04681048400016152,,,{}
+B_pandas,pandas,pandas groupby,100000,-1,-1,1,0.014656278000074963,,,{}
+B_pandas,pandas,pandas groupby,100000,-1,-1,2,0.014006372999574523,,,{}
+B_repartition,spark,DataFrame.repartition + cache,100000,1,-1,0,1.3512397200001942,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,100000,1,-1,0,5.3738754180003525,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,100000,1,-1,0,1.5268399090000457,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,100000,1,-1,1,2.7303924699999698,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,100000,1,-1,1,0.9408913090001079,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,100000,1,-1,2,2.4234497759998703,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,100000,1,-1,2,1.0333814140003597,,,{}
+B_repartition,spark,DataFrame.repartition + cache,100000,2,-1,0,0.6892164999999295,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,100000,2,-1,0,1.046121532000143,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,100000,2,-1,0,0.8731324630007293,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,100000,2,-1,1,1.1182316230006109,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,100000,2,-1,1,0.5448781069999313,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,100000,2,-1,2,1.221060333999958,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,100000,2,-1,2,0.5152387099997213,,,{}
+B_repartition,spark,DataFrame.repartition + cache,100000,4,-1,0,0.5755035349993705,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,100000,4,-1,0,1.2497212260004744,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,100000,4,-1,0,0.635849342000256,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,100000,4,-1,1,2.113562327999716,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,100000,4,-1,1,0.7552761069991902,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,100000,4,-1,2,1.9427231170002415,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,100000,4,-1,2,0.7299635159997706,,,{}
+B_repartition,spark,DataFrame.repartition + cache,100000,8,-1,0,1.1011459750006907,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,100000,8,-1,0,1.5116325509998205,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,100000,8,-1,0,0.4106488929992338,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,100000,8,-1,1,1.4402732680000554,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,100000,8,-1,1,0.5676151549996575,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,100000,8,-1,2,1.470735617000173,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,100000,8,-1,2,0.5870407169995815,,,{}
+B_pandas,pandas,pandas groupby,250000,-1,-1,0,0.0919174179998663,,,{}
+B_pandas,pandas,pandas groupby,250000,-1,-1,1,0.054721054000765434,,,{}
+B_pandas,pandas,pandas groupby,250000,-1,-1,2,0.05552065399933781,,,{}
+B_repartition,spark,DataFrame.repartition + cache,250000,1,-1,0,0.7251905670000269,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,250000,1,-1,0,1.8805747610003891,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,250000,1,-1,0,0.3755442279998533,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,250000,1,-1,1,2.6330841390008572,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,250000,1,-1,1,0.7441998889999013,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,250000,1,-1,2,3.5467241510004897,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,250000,1,-1,2,0.3779408499995043,,,{}
+B_repartition,spark,DataFrame.repartition + cache,250000,2,-1,0,0.7497315370001161,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,250000,2,-1,0,1.9834385419999307,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,250000,2,-1,0,0.36877293300040037,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,250000,2,-1,1,1.8422681390002253,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,250000,2,-1,1,0.5691882970004372,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,250000,2,-1,2,1.8175095169999622,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,250000,2,-1,2,0.4478379890006181,,,{}
+B_repartition,spark,DataFrame.repartition + cache,250000,4,-1,0,0.9490444580005715,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,250000,4,-1,0,2.534649616999559,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,250000,4,-1,0,0.6994761919995653,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,250000,4,-1,1,3.7566275939998377,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,250000,4,-1,1,0.9007328600000619,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,250000,4,-1,2,2.2293849150000824,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,250000,4,-1,2,0.41822164799941675,,,{}
+B_repartition,spark,DataFrame.repartition + cache,250000,8,-1,0,0.9138966239997899,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,250000,8,-1,0,2.1819114390000323,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,250000,8,-1,0,0.5417690860003859,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,250000,8,-1,1,2.2895091440004762,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,250000,8,-1,1,0.5105680450005821,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,250000,8,-1,2,3.048096440000336,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,250000,8,-1,2,0.7900317490002635,,,{}
+B_pandas,pandas,pandas groupby,500000,-1,-1,0,0.1046746459996939,,,{}
+B_pandas,pandas,pandas groupby,500000,-1,-1,1,0.11842175899982976,,,{}
+B_pandas,pandas,pandas groupby,500000,-1,-1,2,0.10553600000002916,,,{}
+B_repartition,spark,DataFrame.repartition + cache,500000,1,-1,0,1.558621772999686,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,500000,1,-1,0,4.275245068000004,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,500000,1,-1,0,0.4401650679992599,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,500000,1,-1,1,3.6260614089997034,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,500000,1,-1,1,0.5839803629996823,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,500000,1,-1,2,4.938953906999814,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,500000,1,-1,2,0.6467585650007095,,,{}
+B_repartition,spark,DataFrame.repartition + cache,500000,2,-1,0,2.5443843120001475,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,500000,2,-1,0,3.8864820580001833,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,500000,2,-1,0,0.5213600350007255,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,500000,2,-1,1,4.0084558710004785,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,500000,2,-1,1,0.45366158399974665,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,500000,2,-1,2,6.127838072000486,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,500000,2,-1,2,1.316184054000587,,,{}
+B_repartition,spark,DataFrame.repartition + cache,500000,4,-1,0,1.8811251819997779,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,500000,4,-1,0,3.9019365519998246,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,500000,4,-1,0,0.48395838099986577,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,500000,4,-1,1,3.851047780999579,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,500000,4,-1,1,0.5051393399999142,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,500000,4,-1,2,6.827974044000257,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,500000,4,-1,2,0.7084459190000416,,,{}
+B_repartition,spark,DataFrame.repartition + cache,500000,8,-1,0,1.418816145999699,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,500000,8,-1,0,4.432978834999631,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,500000,8,-1,0,0.4946879949993672,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,500000,8,-1,1,4.97220268700039,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,500000,8,-1,1,1.0456427640001493,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,500000,8,-1,2,6.023823515000004,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,500000,8,-1,2,0.6132776670001476,,,{}
+B_pandas,pandas,pandas groupby,1000000,-1,-1,0,0.13037146300030145,,,{}
+B_pandas,pandas,pandas groupby,1000000,-1,-1,1,0.11614233199998125,,,{}
+B_pandas,pandas,pandas groupby,1000000,-1,-1,2,0.13524724200033234,,,{}
+B_repartition,spark,DataFrame.repartition + cache,1000000,1,-1,0,1.6898069420003594,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,1000000,1,-1,0,10.083137481999984,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,1000000,1,-1,0,0.9901606670000547,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,1000000,1,-1,1,7.8707289379999565,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,1000000,1,-1,1,0.5795918220001113,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,1000000,1,-1,2,10.609860569000375,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,1000000,1,-1,2,0.5427136200005407,,,{}
+B_repartition,spark,DataFrame.repartition + cache,1000000,2,-1,0,2.8186046299997543,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,1000000,2,-1,0,9.916241406999688,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,1000000,2,-1,0,1.0872812890002024,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,1000000,2,-1,1,7.970590515999902,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,1000000,2,-1,1,0.7016655999996146,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,1000000,2,-1,2,10.663272245000371,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,1000000,2,-1,2,0.6374820310002178,,,{}
+B_repartition,spark,DataFrame.repartition + cache,1000000,4,-1,0,3.0417018640000606,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,1000000,4,-1,0,9.77226202499969,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,1000000,4,-1,0,1.205109223999898,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,1000000,4,-1,1,7.786160872000437,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,1000000,4,-1,1,0.6541824570003882,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,1000000,4,-1,2,10.438330779999887,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,1000000,4,-1,2,0.685101695999947,,,{}
+B_repartition,spark,DataFrame.repartition + cache,1000000,8,-1,0,2.903409517,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,1000000,8,-1,0,9.331039801999395,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,1000000,8,-1,0,1.4873751149998498,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,1000000,8,-1,1,8.245862593999846,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,1000000,8,-1,1,0.78844630399999,,,{}
+B_mapreduce,spark,RDD mapPartitions+reduceByKey,1000000,8,-1,2,10.391810150999845,,,{}
+B_dfagg,spark,DataFrame groupBy.agg,1000000,8,-1,2,0.9380100060006953,,,{}
+D_tuning,sklearn,GridSearchCV,250000,-1,2,0,135.01107290000073,F1_attack_test,0.9520278099652375,"{""best"": ""{'max_depth': 10, 'n_estimators': 20}"", ""cv_scores"": [0.9496855087290831, 0.9498987564260005, 0.9510789988879664, 0.9506493407560521]}"
+D_tuning,spark,MLlib CrossValidator,250000,-1,2,0,324.02101542699984,F1_attack_test,0.9517811606521906,"{""best"": ""{'numTrees': 50, 'maxDepth': 10}"", ""cv_scores"": [0.9493732315171233, 0.9502821600697797, 0.9497376552825649, 0.9507422726226292]}"
+E_sklearn_rf,sklearn,scikit-learn RandomForest,500000,-1,1,0,81.34540347099937,F1_attack,0.9517624159263042,{}
+E_sklearn_rf,sklearn,scikit-learn RandomForest,500000,-1,1,1,85.333812674,F1_attack,0.9517624159263042,{}
+E_sklearn_rf,sklearn,scikit-learn RandomForest,500000,-1,2,0,65.8286970549998,F1_attack,0.9517624159263042,{}
+E_sklearn_rf,sklearn,scikit-learn RandomForest,500000,-1,2,1,69.658596278,F1_attack,0.9517624159263042,{}
+E_spark_rf,spark,MLlib RandomForest (DataFrame API),500000,-1,1,0,117.49345280299985,F1_attack,0.9513732292570106,{}
+E_spark_rf,spark,MLlib RandomForest (DataFrame API),500000,-1,1,1,120.53813537299993,F1_attack,0.9513732292570106,{}
+E_spark_rf,spark,MLlib RandomForest (DataFrame API),500000,-1,2,0,116.68637556800059,F1_attack,0.9513732292570106,{}
+E_spark_rf,spark,MLlib RandomForest (DataFrame API),500000,-1,2,1,125.12034539900014,F1_attack,0.9513732292570106,{}
